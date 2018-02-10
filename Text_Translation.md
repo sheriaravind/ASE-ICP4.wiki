@@ -1,5 +1,9 @@
 Name - Aravind Sheri, Class-Id - 36, Team - 10_2
 
+Technical Partner: 
+Name - Sharath Koppu, Class - ID - 13, Team - 10_2
+Link: https://github.com/sharathk91/ASE-ICP-Spring-2018/wiki/ICP-Lab-%234:-Android-Programming
+
 Problem Statement: Change the Translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to.
 
 Source-Code link - https://github.com/sheriaravind/ASE-ICP4.
