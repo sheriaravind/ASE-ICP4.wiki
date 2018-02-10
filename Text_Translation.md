@@ -24,3 +24,5 @@ Below are the screenshots of the application.
 ![front end](https://raw.githubusercontent.com/sheriaravind/ASE-ICP4/master/Documentation/Images/Application_Frontend.PNG)
 4.Username and Password.
 ![Username and Password](https://raw.githubusercontent.com/sheriaravind/ASE-ICP4/master/Documentation/Images/Username_Password.PNG)
+5. Text after Translation.
+![Translation_Text](https://raw.githubusercontent.com/sheriaravind/ASE-ICP4/master/Documentation/Images/Text_After_Translation.PNG)
