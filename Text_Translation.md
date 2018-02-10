@@ -16,13 +16,13 @@ Steps involved in the App Ceation:
 
 Below are the screenshots of the application.
 
-1. Yandex keys.
+Yandex keys:
 ![Keys](https://raw.githubusercontent.com/sheriaravind/ASE-ICP4/master/Documentation/Images/Yandex%20API%20Key.PNG)
-2.Translate Project.
+Translate Project:
 ![Project](https://raw.githubusercontent.com/sheriaravind/ASE-ICP4/master/Documentation/Images/Translate_Project.PNG)
-3. Front end Page.
+Front end Page:
 ![front end](https://raw.githubusercontent.com/sheriaravind/ASE-ICP4/master/Documentation/Images/Application_Frontend.PNG)
-4.Username and Password.
+Username and Password:
 ![Username and Password](https://raw.githubusercontent.com/sheriaravind/ASE-ICP4/master/Documentation/Images/Username_Password.PNG)
-5. Text after Translation.
+Text after Translation:
 ![Translation_Text](https://raw.githubusercontent.com/sheriaravind/ASE-ICP4/master/Documentation/Images/Text_After_Translation.PNG)
